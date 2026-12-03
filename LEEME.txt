@@ -1,0 +1,3 @@
+Cancha Sur - tienda HTML5 + CSS
+Abre index.html en tu navegador.
+Imagenes en la carpeta img/. Para cambiar precios y nombres edita los archivos .html.
